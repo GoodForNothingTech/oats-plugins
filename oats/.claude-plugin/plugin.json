@@ -1,0 +1,23 @@
+{
+  "name": "oats",
+  "displayName": "Oats",
+  "version": "0.1.9",
+  "description": "Hand work to your Oats agents without leaving the chat: start conversations, follow the replies, and answer the questions and approvals that wait on you.",
+  "author": {
+    "name": "Good For Nothing",
+    "url": "https://useoats.com"
+  },
+  "homepage": "https://useoats.com/guides/use-oats-in-claude-and-chatgpt",
+  "repository": "https://github.com/GoodForNothingTech/oats-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agents",
+    "ai agents",
+    "team",
+    "delegation",
+    "approvals",
+    "inbox"
+  ],
+  "privacyPolicyUrl": "https://useoats.com/privacy",
+  "icon": "./assets/icon.png"
+}

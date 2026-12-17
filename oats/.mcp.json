@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oats": {
+      "type": "http",
+      "url": "https://app.openagentteams.com/mcp"
+    }
+  }
+}
