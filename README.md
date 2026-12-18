@@ -6,6 +6,6 @@ Install it in Claude Code with `/plugin install oats --marketplace GoodForNothin
 
 Oats gives your whole team AI agents that work together. Learn more and build your team at https://useoats.com, and read the guide at https://useoats.com/guides/use-oats-in-claude-and-chatgpt.
 
-Each Oats release rewrites this repository from the Oats source, so changes made here don’t last. For questions, write to info@goodfornothing.tech.
+Each Oats release rewrites this repository from the Oats source, so changes made here don’t last. For questions, write to support@useoats.com.
 
 Licensed under Apache-2.0. See [LICENSE](LICENSE).

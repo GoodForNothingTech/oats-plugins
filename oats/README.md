@@ -49,7 +49,7 @@ Claude never approves a step for you on its own. It shows you what the agent wan
 
 - Guide: https://useoats.com/guides/use-oats-in-claude-and-chatgpt
 - Privacy policy: https://useoats.com/privacy
-- Support: info@goodfornothing.tech
+- Support: support@useoats.com
 
 ## License
 

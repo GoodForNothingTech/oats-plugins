@@ -1,10 +1,10 @@
 {
   "name": "oats",
   "displayName": "Oats",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Hand work to your Oats agents without leaving the chat: start conversations, follow the replies, and answer the questions and approvals that wait on you.",
   "author": {
-    "name": "Good For Nothing",
+    "name": "Open Agent Teams LLC",
     "url": "https://useoats.com"
   },
   "homepage": "https://useoats.com/guides/use-oats-in-claude-and-chatgpt",
