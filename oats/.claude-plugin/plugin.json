@@ -1,7 +1,7 @@
 {
   "name": "oats",
   "displayName": "Oats",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Hand work to your Oats agents without leaving the chat: start conversations, follow the replies, and answer the questions and approvals that wait on you.",
   "author": {
     "name": "Open Agent Teams LLC",

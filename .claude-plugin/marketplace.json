@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "The official Oats plugin: your Oats agents in Claude.",
-    "version": "0.1.10"
+    "version": "0.1.11"
   },
   "plugins": [
     {
       "name": "oats",
       "source": "./oats",
       "description": "Hand work to your Oats agents without leaving the chat: start conversations, follow the replies, and answer the questions and approvals that wait on you.",
-      "version": "0.1.10"
+      "version": "0.1.11"
     }
   ]
 }
