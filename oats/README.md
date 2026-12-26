@@ -31,7 +31,7 @@ Ask Claude in your own words, for example:
 - “What’s waiting on me in Oats?”
 - “How is the launch plan going in #launch?”
 
-Claude never approves a step for you on its own. It shows you what the agent wants to do and its risk label, and waits for your answer. Steps that can’t be undone are approved in Oats itself.
+Claude never approves a step for you on its own. It shows you what the agent wants to do and its risk label, and waits for your answer. Emails, and steps that can’t be undone, are approved in Oats itself.
 
 ## What Oats receives and sends
 
